@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T15:17:17 EDT" name="Suite" finished-at="2026-03-17T15:17:49 EDT" duration-ms="32323">
+    <groups>
+    </groups>
+    <test started-at="2026-03-17T15:17:17 EDT" name="Test" finished-at="2026-03-17T15:17:49 EDT" duration-ms="32323">
+      <class name="AppiumFramework.iOSAppium.iOSBasics">
+        <test-method is-config="true" signature="ConfigureAppium()[pri:0, instance:AppiumFramework.iOSAppium.iOSBasics@71e9ddb4]" started-at="2026-03-17T15:17:17 EDT" name="ConfigureAppium" finished-at="2026-03-17T15:17:30 EDT" duration-ms="13498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="iOSBasicsTest()[pri:0, instance:AppiumFramework.iOSAppium.iOSBasics@71e9ddb4]" started-at="2026-03-17T15:17:30 EDT" name="iOSBasicsTest" finished-at="2026-03-17T15:17:48 EDT" duration-ms="17637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iOSBasicsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AppiumFramework.iOSAppium.iOSBasics@71e9ddb4]" started-at="2026-03-17T15:17:48 EDT" name="tearDown" finished-at="2026-03-17T15:17:49 EDT" duration-ms="1154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AppiumFramework.iOSAppium.iOSBasics -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T14:45:14 EDT" name="Suite" finished-at="2026-03-17T14:46:03 EDT" duration-ms="49263">
+    <groups>
+    </groups>
+    <test started-at="2026-03-17T14:45:14 EDT" name="Test" finished-at="2026-03-17T14:46:03 EDT" duration-ms="49263">
+      <class name="AppiumFramework.iOSAppium.iOSBasics">
+        <test-method is-config="true" signature="ConfigureAppium()[pri:0, instance:AppiumFramework.iOSAppium.iOSBasics@3a44431a]" started-at="2026-03-17T14:45:14 EDT" name="ConfigureAppium" finished-at="2026-03-17T14:45:26 EDT" duration-ms="12442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigureAppium -->
+        <test-method signature="iOSBasicsTest()[pri:0, instance:AppiumFramework.iOSAppium.iOSBasics@3a44431a]" started-at="2026-03-17T14:45:26 EDT" name="iOSBasicsTest" finished-at="2026-03-17T14:46:01 EDT" duration-ms="35084" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.8.3', revision: 'e5e76298c3'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.10'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [1b5f48c2-9215-46f8-931e-88855c0ff479, findElement {using=-ios class chain, value=**/XCUIElementTypeButton[`label=='OK'`]}]
+Capabilities {appium:app: /Users/ashwanth/Library/Dev..., appium:automationName: XCuiTest, appium:databaseEnabled: false, appium:deviceName: iPhone 17, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:platformVersion: 26.3, appium:shouldTerminateApp: true, appium:skipServerInstallation: true, appium:takesScreenshot: true, appium:udid: AB69A882-6737-4FDF-A22A-D22..., appium:usePrebuiltWDA: false, appium:wdaLaunchTimeout: 40000, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 1b5f48c2-9215-46f8-931e-88855c0ff479]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.8.3', revision: 'e5e76298c3'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.10'
+Driver info: io.appium.java_client.ios.IOSDriver
+Command: [1b5f48c2-9215-46f8-931e-88855c0ff479, findElement {using=-ios class chain, value=**/XCUIElementTypeButton[`label=='OK'`]}]
+Capabilities {appium:app: /Users/ashwanth/Library/Dev..., appium:automationName: XCuiTest, appium:databaseEnabled: false, appium:deviceName: iPhone 17, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: false, appium:platformVersion: 26.3, appium:shouldTerminateApp: true, appium:skipServerInstallation: true, appium:takesScreenshot: true, appium:udid: AB69A882-6737-4FDF-A22A-D22..., appium:usePrebuiltWDA: false, appium:wdaLaunchTimeout: 40000, appium:webStorageEnabled: false, platformName: IOS}
+Session ID: 1b5f48c2-9215-46f8-931e-88855c0ff479
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:193)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:543)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:162)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:352)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:344)
+at AppiumFramework.iOSAppium.iOSBasics.iOSBasicsTest(iOSBasics.java:26)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:806)
+at org.testng.TestRunner.run(TestRunner.java:601)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:427)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:387)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iOSBasicsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:AppiumFramework.iOSAppium.iOSBasics@3a44431a]" started-at="2026-03-17T14:46:02 EDT" name="tearDown" finished-at="2026-03-17T14:46:03 EDT" duration-ms="1172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- AppiumFramework.iOSAppium.iOSBasics -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
